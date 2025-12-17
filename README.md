@@ -1,37 +1,31 @@
-# 📧 Email-Reply-AI
+# News Brief Generator
 
-An intelligent assistant to help you craft professional email replies in seconds.
+Get the essence of any news article in seconds, powered by the high-speed Groq API.
 
 ***
 
 ### Table of Contents
 * [About The Project](#about-the-project)
-* [Screenshot](#screenshot)
 * [Key Features](#key-features)
 * [Tech Stack](#tech-stack)
 * [Getting Started](#getting-started)
 * [Usage](#usage)
+* [Roadmap](#roadmap)
+* [License](#license)
+* [Contact](#contact)
 
 ***
 
 ## About The Project
 
-Drafting professional, well-structured email replies can be time-consuming. **Email-Reply-AI** is a tool designed to solve this problem. By pasting the content of an email you've received and providing a simple instruction (e.g., "politely decline" or "accept the invitation"), the system leverages a powerful Large Language Model (LLM) to generate a context-aware, polished, and ready-to-send reply. This project saves users valuable time and mental energy.
-
-***
-
-## Screenshot
-
-<img width="2163" height="1691" alt="image" src="https://github.com/user-attachments/assets/3826837f-3e2d-4744-a7c6-04eada88df6b" />
-
-***
+In an age of information overload, staying updated with the news can be a time-consuming task. The **News Brief Generator** is a tool designed to solve this problem. By providing a URL to a news article, this application leverages the incredible speed of the Groq™ LPU Inference Engine to deliver a concise, accurate, and easy-to-read summary, allowing you to stay informed without reading through lengthy articles.
 
 ## Key Features
 
-* **Context-Aware Generation:** The AI understands the original email to craft relevant replies.
-* **Instruction-Based Control:** Guide the AI with simple prompts to get the exact response you need.
-* **Simple Web Interface:** A clean and intuitive UI built for ease of use.
-* **One-Click Copy:** Instantly copy the generated reply to your clipboard.
+* **Blazing Fast Summaries:** Utilizes the Groq API for near-instant summary generation.
+* **URL-Based Input:** Simply provide a link to a news article to get started.
+* **Accurate & Concise Content:** The AI extracts the most critical points from the article.
+* **Clean & Simple UI:** A straightforward interface that focuses on functionality.
 
 ***
 
@@ -39,7 +33,8 @@ Drafting professional, well-structured email replies can be time-consuming. **Em
 
 * **Backend:** Python
 * **Frontend:** Streamlit
-* **LLM Provider:** Groq API / OpenAI API
+* **LLM Provider:** Groq API
+* **Web Scraping:** BeautifulSoup
 * **Environment Management:** python-dotenv
 
 ***
@@ -57,8 +52,8 @@ Follow these instructions to get a local copy of the project set up and running.
 
 1.  **Clone the repository** to your local machine.
     ```sh
-    git clone [https://github.com/AnirudhAsuri/Email-Reply-AI.git](https://github.com/AnirudhAsuri/Email-Reply-AI.git)
-    cd Email-Reply-AI
+    git clone [https://github.com/AnirudhAsuri/news-brief-generator.git](https://github.com/AnirudhAsuri/news-brief-generator.git)
+    cd news-brief-generator
     ```
 
 2.  **Create and activate a virtual environment.**
@@ -79,10 +74,10 @@ Follow these instructions to get a local copy of the project set up and running.
     ```
 
 4.  **Set up your environment variables.**
-    * Create a file named `.env` by copying the example file.
-    * Add your API key to the `.env` file:
+    * Create a file named `.env` in the root directory.
+    * Add your Groq API key to this file:
         ```env
-        API_KEY="YourSecretApiKeyHere"
+        GROQ_API_KEY="gsk_YourSecretApiKeyHere"
         ```
 
 ***
